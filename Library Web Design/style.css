@@ -1,0 +1,236 @@
+.back-button
+{      
+    position: absolute;
+    top: 25%;
+    left: 20%;  
+    font-family:Verdana, Geneva, Tahoma, sans-serif ;
+    background-color:maroon;
+    color:white;
+    padding: 12px 28px;
+    border: none;
+    text-decoration: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.back-button:hover
+{
+    background-color:red;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.back-button:active
+{
+    transform: translateY(-5px);
+}
+
+  button
+{
+    font-family:Verdana, Geneva, Tahoma, sans-serif ;
+    background-color:maroon;
+    color:white;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+
+button:hover
+  {
+    background-color:red;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  }
+
+button:active
+  {
+    transform: translateY(-5px);
+  }
+
+.h1-text
+{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 100px;
+    font-weight: 700px;
+    color:royalblue;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 6px  rgba(0, 120, 300, 0.8);
+  }
+
+.card
+{
+  width: 450px;
+  margin: 0px auto;
+  padding: 30px;
+  background:whitesmoke;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align:center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease;
+}
+.h2
+{
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 50px;
+  font-weight: 350px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font: bolder;
+  color:cornflowerblue;
+  text-shadow:2px 2px 6px rgba(0, 125, 250, 0.4);
+}
+
+.textbox
+{
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+.card input:focus
+{
+  border-color: #007BFF;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+.card:hover
+{ 
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  background-color: #f8f8f8;
+}
+link
+{
+  color: blue;
+}
+
+.link:hover
+{
+  color: red;
+  text-decoration: underline;
+  transition: all 0.3s ease;
+}
+
+.footer
+{
+    position:relative;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color:whitesmoke;
+    text-align: center;
+    padding: 5px;
+    color: black;
+    font-weight: bold;
+}
+
+.navbar
+{
+    background-color:whitesmoke;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    }
+
+.navbar a
+{
+    color:maroon;
+    text-decoration: none;
+    font-weight: 500;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover
+{
+    color:royalblue;
+    transform: translateY(-5px) scale(1.05);
+    cursor: pointer;
+}
+
+.main-content
+{
+    text-align: center;
+    color: white;
+    margin-top: 80px;
+}
+
+.main-content h1
+{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 70px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 120, 0.8);
+    color: royalblue;
+}
+
+.main-content p
+{
+    font-size: 20px;
+    margin-top: 10px;
+    color: whitesmoke;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.book-section
+{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 60px;
+    padding: 0 20px;
+}
+
+.book-card
+{
+    background-color: whitesmoke;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.book-card:hover
+{
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.book-card img
+{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.book-card h3
+{
+    color: maroon;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.book-card p
+{
+    color: black;
+    font-size: 14px;
+}

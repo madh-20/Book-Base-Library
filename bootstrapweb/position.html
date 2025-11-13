@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style>
+        .img-holder
+        {
+            height: 450px;
+            width: 700px;
+            position: relative;
+        }
+        .img-holder .discount
+        {
+            position: absolute;
+            color: black;
+            top: 10px;
+            right: 15px;
+            background-color: red;
+        }
+        .img-holder img
+        {
+           height: 100%;
+            width: 100%;
+            border:5px solid red;
+        }
+        .discount:hover
+        {
+            color: white;
+            background: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="img-holder">
+        <img src="./images/Beauty.jpg" alt="Image">
+        <div>
+            <h1>Mountains</h1>
+        </div>
+        <div class="discount">
+            <h2>Discount 100%</h2>
+        </div>
+    </div>
+</body>
+</html>
