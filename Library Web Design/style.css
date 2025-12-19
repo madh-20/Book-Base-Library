@@ -74,11 +74,23 @@ button:active
   margin: 0px auto;
   padding: 30px;
   background:whitesmoke;
-  border-radius: 15px;
+  border-radius: 55px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
   text-align:center;
   transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease;
 }
+.card input:focus
+{
+  border-color: #007BFF;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+.card:hover
+{ 
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  background-color: #f8f8f8;
+}
+
 .h2
 {
   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -102,17 +114,7 @@ button:active
   outline: none;
   font-size: 14px;
 }
-.card input:focus
-{
-  border-color: #007BFF;
-  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
-}
-.card:hover
-{ 
-  transform: translateY(-5px) scale(1.03);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-  background-color: #f8f8f8;
-}
+
 link
 {
   color: blue;
@@ -127,14 +129,14 @@ link
 
 .footer
 {
-    position:relative;
+    position:fixed;
     bottom: 0;
     left: 0;
     width: 100%;
     background-color:whitesmoke;
     text-align: center;
     padding: 5px;
-    color: black;
+    color: maroon;
     font-weight: bold;
 }
 
@@ -162,6 +164,31 @@ link
     color:royalblue;
     transform: translateY(-5px) scale(1.05);
     cursor: pointer;
+}
+
+.search-bar
+{
+  display:flex;
+  justify-content:center;
+  margin: 20px auto;
+  width: 1250px;
+}
+
+.search-bar input
+{
+  width:100%;
+  padding: 15px 10px;
+  border: none;
+  outline: none; 
+  border-radius: 25px;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.search-bar input:focus
+{
+  border: 2px solid #007BFF;
+  outline: none;
 }
 
 .main-content
@@ -233,4 +260,11 @@ link
 {
     color: black;
     font-size: 14px;
+}
+
+.plans-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
 }
